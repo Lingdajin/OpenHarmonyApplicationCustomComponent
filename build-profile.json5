@@ -1,0 +1,68 @@
+/*
+ * Copyright (c) 2022 Huawei Device Co., Ltd.
+ * Licensed under the Apache License, Version 2.0 (the "License")
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+{
+  "app": {
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 12,
+        "compatibleSdkVersion": 12,
+        "runtimeOS": "OpenHarmony"
+      }
+    ],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:/Users/Admin/.ohos/config/openharmony/default_application_HDGTOiNFK6kkjsTzg0CZOE5tcLKCueCBetIwHRUbkXk=.cer",
+          "storePassword": "0000001A8AC4C38553B20C21153E5FD7DFDF5A4981CE5BE5490D1B5A50E52B18E70B1BC272294B2A192F",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001AE54FE04269F6FE8589AEDD6611219030D98D38BB57F5F4B5F37BBB4FEB6F8F6D88CF55815832",
+          "profile": "C:/Users/Admin/.ohos/config/openharmony/default_application_HDGTOiNFK6kkjsTzg0CZOE5tcLKCueCBetIwHRUbkXk=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/Admin/.ohos/config/openharmony/default_application_HDGTOiNFK6kkjsTzg0CZOE5tcLKCueCBetIwHRUbkXk=.p12"
+        }
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "harA",
+      "srcPath": "./harA"
+    },
+    {
+      "name": "harB",
+      "srcPath": "./harB"
+    },
+    {
+      "name": "RouterModule",
+      "srcPath": "./RouterModule"
+    }
+  ]
+}
